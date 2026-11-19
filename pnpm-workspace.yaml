@@ -13,8 +13,8 @@ onlyBuiltDependencies:
 # Force patched versions of transitive deps with open CVEs (via
 # @modelcontextprotocol/sdk). Drop these once the SDK bumps them upstream.
 overrides:
-  fast-uri: ^3.1.2
-  ip-address: ^10.1.1
+  fast-uri: ^3.1.9
+  ip-address: ^10.7.4
   # The SDK spawns stdio subprocesses through cross-spawn, which we never use
   # (we are the server), but keep it on a patched 7.x anyway.
   cross-spawn: ^7.1.0
